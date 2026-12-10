@@ -8,5 +8,5 @@ permissions:
 
 jobs:
   release:
-    uses: PIH/openmrs-contrib-distro-tools/.github/workflows/release-to-sonatype.yml@main
+    uses: PIH/openmrs-contrib-distro-tools/.github/workflows/release-to-openmrs-jfrog.yml@main
     secrets: inherit

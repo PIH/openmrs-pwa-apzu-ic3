@@ -12,7 +12,7 @@ jobs:
     concurrency:
       group: build-and-deploy-${{ github.ref }}
       cancel-in-progress: true
-    uses: PIH/openmrs-contrib-distro-tools/.github/workflows/build-and-deploy-to-sonatype.yml@main
+    uses: PIH/openmrs-contrib-distro-tools/.github/workflows/build-and-deploy-to-openmrs-jfrog.yml@main
     secrets: inherit
 
   trigger-downstream-builds:
